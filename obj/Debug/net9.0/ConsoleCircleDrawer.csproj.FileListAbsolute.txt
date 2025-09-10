@@ -1,0 +1,14 @@
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\bin\Debug\net9.0\ConsoleCircleDrawer.exe
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\bin\Debug\net9.0\ConsoleCircleDrawer.deps.json
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\bin\Debug\net9.0\ConsoleCircleDrawer.runtimeconfig.json
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\bin\Debug\net9.0\ConsoleCircleDrawer.dll
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\bin\Debug\net9.0\ConsoleCircleDrawer.pdb
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\ConsoleCircleDrawer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\ConsoleCircleDrawer.AssemblyInfoInputs.cache
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\ConsoleCircleDrawer.AssemblyInfo.cs
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\ConsoleCircleDrawer.csproj.CoreCompileInputs.cache
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\ConsoleCircleDrawer.dll
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\refint\ConsoleCircleDrawer.dll
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\ConsoleCircleDrawer.pdb
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\ConsoleCircleDrawer.genruntimeconfig.cache
+C:\Users\Ozgur\OneDrive\Masaüstü\CircleDrawer\ConsoleCircleDrawer\obj\Debug\net9.0\ref\ConsoleCircleDrawer.dll

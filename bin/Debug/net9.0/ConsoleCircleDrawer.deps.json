@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ConsoleCircleDrawer/1.0.0": {
+        "runtime": {
+          "ConsoleCircleDrawer.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ConsoleCircleDrawer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
